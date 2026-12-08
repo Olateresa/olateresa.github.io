@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olateresa | AI Developer Portfolio</title>
+  <meta name="description" content="My AI development journey, projects, and practical experiments building AI agents.">
+  <style>
+    :root {
+      --navy: #07152d;
+      --navy-light: #102442;
+      --gold: #e3bf68;
+      --lemon: #b7ed32;
+      --white: #f7f9fc;
+      --muted: #b7c3d7;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--navy);
+      color: var(--white);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: min(1080px, 90%);
+      margin: auto;
+    }
+
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid #263751;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      color: var(--gold);
+      font-size: 1.15rem;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    nav a:not(.brand) {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 14px;
+      font-size: .92rem;
+    }
+
+    .hero { padding: 85px 0 70px; }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: .8rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 8vw, 4.5rem);
+      line-height: 1.1;
+      margin: 18px 0;
+    }
+
+    h1 span { color: var(--gold); }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 650px;
+      font-size: 1.08rem;
+    }
+
+    .button {
+      display: inline-block;
+      margin: 16px 10px 0 0;
+      padding: 12px 19px;
+      border-radius: 8px;
+      background: var(--gold);
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--white);
+      border: 1px solid #53647d;
+    }
+
+    section { padding: 48px 0; }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    .section-intro { color: var(--muted); }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 28px;
+    }
+
+    .card {
+      background: var(--navy-light);
+      border: 1px solid #263751;
+      border-radius: 16px;
+      padding: 25px;
+    }
+
+    .project-tag {
+      color: var(--gold);
+      font-size: .78rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .paymina .project-tag,
+    .paymina h3 { color: var(--lemon); }
+
+    .card h3 { font-size: 1.4rem; margin: 12px 0; }
+    .card p { color: var(--muted); }
+
+    .card a {
+      display: inline-block;
+      margin: 8px 12px 0 0;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .paymina a { color: var(--lemon); }
+    .agent a { color: var(--gold); }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .skills span {
+      padding: 8px 13px;
+      background: #102442;
+      border: 1px solid #30415c;
+      border-radius: 30px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .about-box {
+      background: #102442;
+      border-left: 4px solid var(--gold);
+      border-radius: 8px;
+      padding: 22px;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 35px;
+      padding: 28px 0;
+      border-top: 1px solid #263751;
+      color: var(--muted);
+      font-size: .9rem;
+      text-align: center;
+    }
+
+    @media (max-width: 500px) {
+      .hero { padding-top: 60px; }
+      nav a:not(.brand) { margin-left: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="brand" href="#">OLATERESA<span>.</span></a>
+        <div>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="eyebrow">Learning by building</div>
+      <h1>Building useful<br><span>AI solutions.</span></h1>
+      <p>
+        Welcome to my AI developer portfolio. I'm learning to build practical
+        AI assistants and agents by creating projects, testing ideas, and
+        improving step by step.
+      </p>
+      <a class="button" href="#projects">Explore my projects</a>
+      <a class="button secondary" href="#about">My journey</a>
+    </section>
+
+    <section id="projects" class="container">
+      <div class="eyebrow">Selected work</div>
+      <h2 class="section-title">My AI Projects</h2>
+      <p class="section-intro">
+        Practical projects that show what I'm learning and building.
+      </p>
+
+      <div class="projects">
+        <article class="card paymina">
+          <div class="project-tag">AI Support Assistant</div>
+          <h3>PayMina AI Support</h3>
+          <p>
+            A fictional payment-support assistant designed to provide clear,
+            polite guidance for common payment questions while respecting
+            privacy and safety.
+          </p>
+          <a href="https://paymina-ai.onrender.com" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+          <a href="https://github.com/Olateresa/paymina-ai" target="_blank" rel="noopener noreferrer">View code ↗</a>
+        </article>
+
+        <article class="card agent">
+          <div class="project-tag">AI Agent Learning Project</div>
+          <h3>My First AI Agent</h3>
+          <p>
+            A Python and Gemini learning prototype featuring request
+            classification, a safe calculator, input checks, and graceful
+            handling of unsupported requests and service errors.
+          </p>
+          <a href="https://github.com/Olateresa/my-first-ai-agent" target="_blank" rel="noopener noreferrer">View notebook & code ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="container">
+      <div class="eyebrow">My journey</div>
+      <h2 class="section-title">About Me</h2>
+      <div class="about-box">
+        I'm an aspiring AI agent developer building my skills through
+        hands-on projects. My approach is to learn by doing, test my work,
+        understand errors, and keep improving. This portfolio documents
+        my progress as I grow.
+      </div>
+    </section>
+
+    <section id="skills" class="container">
+      <div class="eyebrow">What I'm learning</div>
+      <h2 class="section-title">Skills & Tools</h2>
+      <p class="section-intro">
+        Skills developed and practised through my current projects.
+      </p>
+      <div class="skills">
+        <span>Python fundamentals</span>
+        <span>AI assistants</span>
+        <span>AI agent concepts</span>
+        <span>Google Gemini API</span>
+        <span>Input validation</span>
+        <span>Safety testing</span>
+        <span>GitHub</span>
+        <span>Gradio</span>
+        <span>Debugging with AI</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Built with curiosity, practice, and a commitment to learning.</p>
+      <p>© 2026 Olateresa · AI Developer Portfolio</p>
+    </div>
+  </footer>
+</body>
+</html>
